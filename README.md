@@ -1,6 +1,6 @@
 # Lucas Soares
 
-**Desenvolvedor back-end Python · automação, coleta de dados e processamento de mídia**
+Desenvolvedor back-end Python. Trabalho com automação, coleta de dados e processamento de mídia.
 
 <p>
   <a href="https://www.linkedin.com/in/lucas-soares-77054b30b/">
@@ -13,85 +13,69 @@
 
 ## Sobre mim
 
-Sou desenvolvedor back-end com foco em Python e estudante de Ciência da Computação. Trabalho principalmente com captura de dados por HTTP, integração com APIs, web scraping e processamento de vídeo.
+Sou desenvolvedor back-end e estudo Ciência da Computação. Trabalho quase sempre com Python, em captura de dados por HTTP, integração com APIs, web scraping e processamento de vídeo.
 
-Boa parte da minha experiência é com sistemas que dependem de serviços externos, nos quais sessões expiram, respostas mudam e conexões caem. Por isso, dou bastante atenção ao tratamento de falhas, aos logs e aos testes.
+Muitos dos sistemas em que trabalhei dependem de serviços externos. A sessão expira, a resposta da API muda, a conexão cai no meio do processo. Por isso, dou bastante atenção a tratamento de falhas, logs e testes.
 
-Também participo de projetos full stack em TypeScript, da API à interface, e desenvolvo aplicativos desktop e Android quando o projeto pede.
+Também trabalho em projetos full stack com TypeScript, da API à interface, e faço aplicativos desktop e Android quando o projeto pede.
 
 ## Experiência
 
 ### Captura HTTP e integração com APIs
 
-- Integração direta com APIs, incluindo autenticação, cookies e renovação de sessões.
-- Substituição de fluxos que dependiam de navegador por requisições HTTP.
-- Captura e download de streams HLS e DASH, ao vivo e sob demanda.
+Integro sistemas direto com APIs e cuido da autenticação, dos cookies e da renovação das sessões. Já troquei vários fluxos que dependiam de um navegador aberto por requisições HTTP. Também trabalho com captura e download de streams HLS e DASH, ao vivo e sob demanda.
 
 ### Web scraping e automação
 
-- Coleta de dados com requisições HTTP, Playwright e Selenium.
-- Paginação, limites de coleta, remoção de duplicados e exportação de dados estruturados.
-- Ferramentas de linha de comando para automatizar tarefas manuais.
+Coleto dados com requisições HTTP, Playwright ou Selenium, conforme o que o site exige. Isso inclui lidar com paginação, limites de coleta e itens duplicados até chegar a dados estruturados para exportar. Para tarefas manuais, costumo criar ferramentas de linha de comando.
 
 ### Investigação técnica e formatos de mídia
 
-- Análise de tráfego HTTP para entender APIs com pouca ou nenhuma documentação.
-- Conhecimento da estrutura interna de vídeos em streaming, como manifestos, segmentos, faixas e MP4 fragmentado.
-- Noções práticas de criptografia, tokens e certificados aplicadas à integração de sistemas.
-- Persistência para investigar problemas difíceis até a causa e documentar o que foi descoberto.
+- Analiso tráfego HTTP para entender APIs com pouca ou nenhuma documentação.
+- Conheço a estrutura interna de vídeos em streaming: manifestos, segmentos, faixas e MP4 fragmentado.
+- Tenho noções práticas de criptografia, tokens e certificados, que uso para integrar sistemas.
+
+Quando um problema é difícil, investigo até achar a causa e documento o que descobri.
 
 ### Confiabilidade
 
-- Tratamento explícito de falhas, com o motivo de cada erro registrado.
-- Retomada de processos sem refazer o que já foi concluído.
-- Controle de execuções simultâneas para evitar conflitos entre processos.
+Registro o motivo de cada erro, para que uma falha não passe em silêncio. Se um processo é interrompido, ele deve continuar de onde parou, sem refazer o que já terminou. Também controlo execuções simultâneas para que um processo não atrapalhe o outro.
 
 ### Arquitetura, código limpo e testes
 
-- Projetos organizados com DDD e arquitetura hexagonal.
-- Refatoração de código legado, com remoção de duplicações e de fluxos sem uso.
-- Testes automatizados com Pytest, tipagem com mypy e padronização com Ruff.
+Organizo projetos com DDD e arquitetura hexagonal. Já refatorei bastante código legado, tirando duplicações e fluxos que ninguém mais usava. Testo com Pytest, verifico tipos com mypy e padronizo o código com Ruff.
 
 ### Dados e armazenamento
 
-- Projetos integrados com PostgreSQL para controlar tarefas, estados e resultados.
-- Envio e recuperação de arquivos no AWS S3.
+Trabalho em projetos que usam PostgreSQL para controlar tarefas, estados e resultados, e AWS S3 para enviar e recuperar arquivos.
 
 ### Ambientes, redes e acesso remoto
 
-- Configuração de computadores Windows para acesso remoto, com SSH, VPN e área de trabalho remota.
-- Scripts em PowerShell para atualizar várias máquinas, coletar logs e diagnosticar problemas de rede.
-- Uso do Android Studio, do emulador Android e de máquinas virtuais quando o projeto exige um ambiente específico.
+Configuro computadores Windows para acesso remoto com SSH, VPN e área de trabalho remota. Escrevo scripts em PowerShell para atualizar várias máquinas, coletar logs e descobrir problemas de rede. Se o projeto exige um ambiente específico, uso Android Studio, emulador Android ou máquinas virtuais.
 
 ## Projetos públicos
 
 ### [Kwai Collector](https://github.com/Lucas7721/VoxRadar_technical_challenges/tree/solution/kwai-nivel1-lucas7721-ddd)
 
-Ferramenta de linha de comando que coleta posts e comentários públicos do Kwai e exporta os dados em JSON. Foi a minha solução para um desafio técnico.
+Ferramenta de linha de comando que coleta posts e comentários públicos do Kwai e exporta em JSON. Foi minha solução para um desafio técnico.
 
-- Busca por palavra-chave, por perfil ou pelos comentários de uma postagem.
-- Coleta por HTTP, sem login e sem navegador.
-- Código organizado com DDD e Ports & Adapters.
+Dá para buscar por palavra-chave, por perfil ou pelos comentários de uma postagem. A coleta é feita por HTTP, sem login nem navegador, e o código segue DDD com Ports & Adapters.
 
 `Python` `HTTPX` `Pydantic` `Typer` `Pytest`
 
 ### [App Metric](https://github.com/Lucas7721/App-metric)
 
-Aplicativo desktop que rastreia um objeto em um vídeo e analisa o movimento dele.
+Aplicativo desktop que segue um objeto em um vídeo e mede a velocidade, a distância percorrida e a eficiência da trajetória. O rastreamento usa os algoritmos CSRT e KCF do OpenCV.
 
-- Rastreamento com os algoritmos CSRT e KCF do OpenCV.
-- Cálculo de velocidade, distância percorrida e eficiência da trajetória.
-- Exportação do vídeo processado, da trajetória em CSV e de um relatório em texto.
+No final, ele gera o vídeo processado, um CSV com a trajetória e um relatório em texto.
 
 `Python` `OpenCV` `CustomTkinter`
 
 ### [MedAlert24](https://github.com/Lucas7721/App-MedAlert24)
 
-Aplicação full stack para controlar medicamentos de várias pessoas na mesma conta.
+Aplicação full stack para controlar os medicamentos de várias pessoas em uma só conta. Cada pessoa tem um perfil com agenda diária, medicamentos e histórico de doses.
 
-- Perfis separados, cada um com agenda diária, medicamentos e histórico de doses.
-- Autenticação com JWT e validação de dados com Zod.
-- Monorepo com tipos e regras compartilhados entre a API e a interface.
+O projeto é um monorepo em que a API e a interface compartilham tipos e regras. O login usa JWT, e os dados são validados com Zod.
 
 `TypeScript` `React` `Express` `SQLite` `Tailwind CSS`
 
@@ -99,47 +83,37 @@ Aplicação full stack para controlar medicamentos de várias pessoas na mesma c
 
 ### AI Race Tycoon
 
-Jogo de simulação e gestão, em desenvolvimento na Godot, no qual o jogador administra um laboratório de inteligência artificial.
+Jogo de simulação e gestão que estou desenvolvendo na Godot. O jogador administra um laboratório de inteligência artificial: contrata funcionários, aceita contratos, investe em pesquisa e infraestrutura e lança modelos de IA.
 
-- Contratação de funcionários, contratos, pesquisa, infraestrutura e lançamento de modelos de IA.
-- Economia própria, com laboratórios rivais, mercado dinâmico, eventos e condições de vitória.
-- Código dividido por funcionalidade, com regras do jogo separadas das telas e sistema de salvamento.
+O jogo tem economia própria, laboratórios rivais, um mercado que muda com o tempo, eventos e condições de vitória. O código é dividido por funcionalidade, com as regras separadas das telas, e já tem sistema de salvamento.
 
 `Godot` `GDScript`
 
 ### Plataforma de acompanhamento estético
 
-Projeto em equipe para acompanhar pacientes antes e depois de procedimentos.
+Projeto em equipe para acompanhar pacientes antes e depois de procedimentos. Desenvolvi a API, com sessões, permissões, agenda e auditoria, e liguei o front-end a ela, já que antes os dados ficavam salvos no navegador.
 
-- Desenvolvi a API, com sessões, permissões, agenda e auditoria.
-- Integrei o front-end ao servidor, substituindo os dados salvos no navegador.
-- Criei o envio de mensagens e de retornos da profissional aos pacientes.
-- Empacotei o sistema como aplicativo instalável para Windows.
+Também criei o envio de mensagens e de retornos da profissional aos pacientes e empacotei o sistema como aplicativo instalável para Windows.
 
 `TypeScript` `Fastify` `SQLite` `React` `Electron`
 
 ### App Android para tradução de mangás
 
-Projeto em equipe que envia capítulos baixados no celular para um servidor de tradução e os substitui pela versão traduzida.
+Projeto em equipe. O app envia os capítulos baixados no celular para um servidor de tradução e depois troca o original pela versão traduzida.
 
-- Fila persistente, que retoma traduções já enviadas.
-- Upload e download em streaming, sem carregar o arquivo inteiro na memória.
-- Validação e backup antes de substituir o capítulo original.
+A fila fica salva no aparelho e retoma traduções que já foram enviadas. O envio e o download são feitos em streaming, sem carregar o arquivo inteiro na memória. Antes de substituir um capítulo, o app valida o arquivo novo e faz backup do original.
 
 `TypeScript` `React` `Capacitor` `Java`
 
 ## Ferramentas para o dia a dia
 
-Quando uma tarefa fica repetitiva, costumo criar uma ferramenta para resolvê-la. Algumas são de uso privado:
-
-- **Extensões para Chrome e Edge:** criadas por mim para agilizar tarefas repetitivas no navegador.
-- **Transcrição local:** converte lotes de áudios e vídeos em texto com Whisper, usando GPU ou CPU, sem enviar os arquivos para serviços externos.
+Quando uma tarefa fica repetitiva, costumo criar uma ferramenta para ela. Fiz extensões próprias para Chrome e Edge, que uso para agilizar o que faço no navegador, e um transcritor local que converte lotes de áudios e vídeos em texto com Whisper. Ele roda em GPU ou CPU e não envia os arquivos para nenhum serviço externo.
 
 `JavaScript` `Manifest V3` `Python` `Whisper` `PowerShell`
 
 ## Tecnologias
 
-**Back-end e dados**
+### Back-end e dados
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -157,7 +131,7 @@ Quando uma tarefa fica repetitiva, costumo criar uma ferramenta para resolvê-la
   <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
 </p>
 
-**Automação, vídeo e IA**
+### Automação, vídeo e IA
 
 <p>
   <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" />
@@ -170,7 +144,7 @@ Quando uma tarefa fica repetitiva, costumo criar uma ferramenta para resolvê-la
   <img alt="Whisper" src="https://img.shields.io/badge/Whisper-412991?style=flat-square" />
 </p>
 
-**Interfaces e ferramentas**
+### Interfaces e ferramentas
 
 <p>
   <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white" />
